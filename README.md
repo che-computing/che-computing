@@ -18,6 +18,30 @@ Students will complete a final project creating an interactive visualization of 
 
 Familiarity with Python basics: variable types, loops, and functions. Some Python fundamentals will be reviewed in the course.
 
+## How to Use This Repository
+
+1. **Clone the repository** (one time):
+   ```bash
+   git clone https://github.com/emfurst/che-computing.git
+   ```
+
+2. **Check for updates** and pull if available:
+   ```bash
+   git fetch
+   git status
+   git pull   # if updates are available
+   ```
+
+3. **Do your work** in the `students/` directory — instructor updates will never modify this folder
+
+4. **Save your work locally** with commits:
+   ```bash
+   git add .
+   git commit -m "description of work"
+   ```
+
+This is a pull-only workflow. See [git_instructions.md](git_instructions.md) for detailed guidance.
+
 ## Repository Structure
 
 | Folder | Contents |
