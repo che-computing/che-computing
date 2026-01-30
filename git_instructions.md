@@ -1,4 +1,4 @@
-# Using Git Safely in This Course (Pull-Only Workflow)
+# Using Git Safely in This Course (A Pull-Only Workflow)
 
 This repository is **read-only for students**. You will **pull updates from the instructor**, but you will **not push changes back** to this repository.
 
