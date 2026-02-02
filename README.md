@@ -22,7 +22,7 @@ Familiarity with Python basics: variable types, loops, and functions. Some Pytho
 
 1. **Clone the repository** (one time):
    ```bash
-   git clone https://github.com/emfurst/che-computing.git
+   git clone https://github.com/che-computing/che-computing.git
    ```
 
 2. **Check for updates** and pull if available:

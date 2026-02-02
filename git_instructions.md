@@ -10,7 +10,7 @@ Your work will be done locally on your machine.
 
 Clone the course repository:
 ```bash
-git clone https://github.com/emfurst/che-computing.git
+git clone https://github.com/che-computing/che-computing.git
 cd che-computing
 ```
 
