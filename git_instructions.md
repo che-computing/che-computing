@@ -1,8 +1,8 @@
 # Using Git Safely in This Course (A Pull-Only Workflow)
 
-This repository is **read-only for students**. You will **pull updates from the instructor**, but you will **not push changes back** to this repository.
+This repository is **read-only for students**. You have read-only access through the che-computing organization team, so any push attempts will be rejected by GitHub.
 
-Your work will be done locally on your machine.
+You will **pull updates from the instructor**, but you will **not push changes back** to this repository. Your work will be done locally on your machine.
 
 ---
 
@@ -110,8 +110,8 @@ Ask for help **before** running destructive commands.
 
 ## Key takeaway
 
-- Treat the repository as **read-only**
+- The repository is **read-only** (push attempts will be rejected)
 - `git pull` is safe
 - Git will not overwrite your work without warning
 - Commit locally to protect your work
-- Only edit files in your assigned directory
+- Only edit files in the `students/` directory

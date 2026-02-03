@@ -4,12 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-This is a Python project for CHEG 667-013 (chemical engineering computing course). The repository is newly initialized and awaiting initial development.
-
-## Current State
-
-- **Language**: Python (based on .gitignore configuration)
-- **License**: MIT
+Course materials repository for CHEG 667-013 (chemical engineering computing). Contains lecture materials, examples, and student workspace.
 
 ## Course Module Structure
 
@@ -18,19 +13,13 @@ This is a Python project for CHEG 667-013 (chemical engineering computing course
 - `CLI/` - Command-line interface usage
 - `Tidy_Data/` - Data organization and cleaning (pandas)
 - `Visualization/` - Data visualization (matplotlib, etc.)
-- `Scientific_Computing_Stack/` - NumPy, SciPy, and related tools
+- `Scientific_Computing_Stack/` - NumPy, SciPy, and numerical methods
 - `Projects/` - Course projects
-
-## Planned Tooling (from .gitignore)
-
-The .gitignore suggests future use of:
-- **Testing**: pytest
-- **Linting**: Ruff
-- **Type checking**: mypy
-- **Notebooks**: Jupyter/Marimo
+- `students/` - Student work directory (not modified by instructors)
 
 ## Git Workflow
 
-- **Main branch**: `main`
-- **Development branch**: `initial-build-out`
-- **Remote**: https://github.com/emfurst/che-computing.git
+- **Main branch**: `main` (stable, for student access)
+- **Development branch**: `initial-build-out` (instructor changes)
+- **Remote**: https://github.com/che-computing/che-computing.git
+- Students use a pull-only workflow (see `git_instructions.md`)
