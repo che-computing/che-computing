@@ -42,6 +42,10 @@ Familiarity with Python basics: variable types, loops, and functions. Some Pytho
 
 This is a pull-only workflow. See [git_instructions.md](git_instructions.md) for detailed guidance.
 
+## AI Policy
+
+We encourage the use of LLMs (ChatGPT, Claude, GitHub Copilot, etc.) as coding tools in this course. See [ai_policy.md](ai_policy.md) for guidelines and resources.
+
 ## Repository Structure
 
 | Folder | Contents |

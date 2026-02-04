@@ -1,10 +1,10 @@
 # To-Do
 
-- [ ] Add AI policy
+- [x] Add AI policy
 - [ ] Populate directories with course content
   - [x] Introduction/
   - [ ] Python_Basics/
-  - [ ] CLI/
+  - [x] CLI/
   - [ ] Tidy_Data/
   - [ ] Visualization/
   - [ ] Scientific_Computing_Stack/
