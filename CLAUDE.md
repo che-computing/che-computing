@@ -9,9 +9,13 @@ Course materials repository for CHEG 667-013 (chemical engineering computing). C
 ## Course Module Structure
 
 - `Introduction/` - Course introduction materials
+  - `lecture_1/` - Python, Jupyter, NumPy intro
+  - `lecture_2/` - Lorenz system, continued intro
+  - `lecture_3/` - Plotting (matplotlib) and pandas intro
 - `Python_Basics/` - Python fundamentals
 - `CLI/` - Command-line interface usage
 - `Tidy_Data/` - Data organization and cleaning (pandas)
+  - `data_lecture_1/` - Pokemon dataset, pandas exercises, CSV data
 - `Visualization/` - Data visualization (matplotlib, etc.)
 - `Scientific_Computing_Stack/` - NumPy, SciPy, and numerical methods
 - `Projects/` - Course projects

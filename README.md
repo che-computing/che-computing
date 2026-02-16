@@ -50,10 +50,11 @@ We encourage the use of LLMs (ChatGPT, Claude, GitHub Copilot, etc.) as coding t
 
 | Folder | Contents |
 |--------|----------|
-| `Introduction/` | Course introduction materials |
+| `Introduction/` | Python, Jupyter, NumPy, plotting, and pandas intro (lectures 1-3) |
 | `Python_Basics/` | Python fundamentals review |
 | `CLI/` | Command-line interface usage |
 | `Tidy_Data/` | Data organization with pandas |
 | `Visualization/` | Matplotlib and data visualization |
 | `Scientific_Computing_Stack/` | NumPy, SciPy, and numerical methods |
 | `Projects/` | Project templates and examples |
+| `students/` | Student work directory |
