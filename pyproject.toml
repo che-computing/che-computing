@@ -7,6 +7,7 @@ requires-python = ">=3.12"
 dependencies = [
     "great-tables>=0.20.0",
     "ipykernel>=7.2.0",
+    "ipywidgets>=8.1.8",
     "jupyterlab>=4.5.4",
     "matplotlib>=3.10.8",
     "numpy>=2.4.2",
