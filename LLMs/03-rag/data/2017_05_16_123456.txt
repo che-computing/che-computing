@@ -1,0 +1,85 @@
+Subject: Employee Appreciation Week
+Date: 2017_05_16_123456
+
+To the University of Delaware Community - President Dennis Assanis
+
+
+	
+/* Smartphones (landscape) ----------- */
+
+@media only screen and (max-width: 568px) {
+	img.logo {width:413px;}
+	}
+
+
+
+
+
+
+
+
+
+	
+		
+			
+				
+					
+						
+						
+
+May 16, 2017
+
+Dear colleague,
+
+
+Our first year together has been one of amazing accomplishments and exciting opportunities. At the heart of our success has been you — the University of Delaware’s exceptional faculty and staff. To thank you and celebrate everything you do, we are launching our first Employee Appreciation Week.
+
+The full week of events includes:
+
+
+  Monday, June 5—UDidIt Picnic 
+  
+  Tuesday, June 6—Self-Care Day 
+  Wednesday, June 7—UD Spirit Day 
+  Thursday, June 8—Flavors of UD 
+
+  Friday, June 9—Employee Appreciation Night at the Blue Rocks 
+
+The week is a collaborative effort by Employee Health & Wellbeing and Human Resources. You can get all the details here.  
+
+We are dedicated to cultivating together an environment where employees are happy, healthy and continue to bring their best selves to work each day. The work you do benefits our students, our community and the world. I am truly grateful for your talents, skills, ideas and enduring commitment to the University.  
+	 
+Eleni and I hope you enjoy Employee Appreciation Week with your team and your family, and we look forward to seeing you at the many events.
+
+Best,
+						
+						
+							
+								
+							
+							
+								Dennis AssanisPresident
+							
+						
+						
+					
+				
+	
+						
+		
+	
+	
+		
+			
+				
+					
+						University of Delaware   •   Newark, DE 19716   •   USA  •   (302) 831-2792   •   www.udel.edu/president
+					
+				
+			
+		
+			
+
+
+
+img { display: block !important; }

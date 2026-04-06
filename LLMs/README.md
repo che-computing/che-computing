@@ -1,0 +1,68 @@
+# LLMs for Engineers
+
+**CHEG 667-013 — Chemical Engineering with Computers**  
+Department of Chemical and Biomolecular Engineering, University of Delaware
+
+A hands-on workshop on Large Language Models and machine learning for engineers. Learn how to train a GPT from scratch, run local models, build retrieval-augmented generation systems, then tie it back to underlying machine learning methods by implementing a simple neural network.
+
+## Sections
+
+| # | Topic | Description |
+|---|-------|-------------|
+| [01](01-nanogpt/) | **nanoGPT** | Train a small transformer on Shakespeare. Explore model parameters, temperature, and text generation. |
+| [02](02-ollama/) | **Local models with Ollama** | Run pre-trained LLMs locally. Summarize documents, query arXiv, generate code, build custom models. |
+| [03](03-rag/) | **Retrieval-Augmented Generation** | Build a RAG system: chunk documents, embed them, and query with an LLM grounded in your own data. |
+| [04](04-semantic-search/) | **Advanced retrieval** | Hybrid BM25 + vector search with cross-encoder re-ranking. Compares summarization versus raw retrieval. |
+| [05](05-neural-networks/) | **Building a neural network** | Implement a one-hidden-layer network from scratch in numpy, then in PyTorch. Fits $C_p(T)$ data for N₂. |
+
+
+
+## Prerequisites
+
+- A terminal (macOS/Linux, or WSL on Windows)
+- Python 3.10+
+- Basic comfort with the command line
+- [Ollama](https://ollama.com) (sections 02–04)
+
+## Getting started
+
+
+
+Each section has its own `README.md` with a full walkthrough, exercises, and any code or data needed.
+
+### Additional dependencies
+
+These sections require libraries beyond the base course environment. From the top-level project directory, add them with `uv`:
+
+**Section 01 (nanoGPT) and 05 (neural networks):**
+
+```bash
+uv add torch numpy matplotlib
+```
+
+**Sections 03–04 (RAG and semantic search):**
+
+```bash
+uv add llama-index-core llama-index-readers-file llama-index-llms-ollama llama-index-embeddings-huggingface llama-index-retrievers-bm25 sentence-transformers nltk
+```
+
+Then run scripts with `uv run`:
+
+```bash
+uv run python LLMs/05-neural-networks/nn_torch.py
+```
+
+Or activate the environment:
+
+```bash
+source .venv/bin/activate
+python LLMs/05-neural-networks/nn_torch.py
+```
+
+## License
+
+MIT
+
+## Author
+
+Eric M. Furst, University of Delaware
