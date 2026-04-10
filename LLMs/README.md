@@ -46,17 +46,19 @@ uv add torch numpy matplotlib
 uv add llama-index-core llama-index-readers-file llama-index-llms-ollama llama-index-embeddings-huggingface llama-index-retrievers-bm25 sentence-transformers nltk
 ```
 
-Then run scripts with `uv run`:
+Then `cd` into the section directory before running scripts or notebooks, since they reference local data files:
 
 ```bash
-uv run python LLMs/05-neural-networks/nn_torch.py
+cd LLMs/05-neural-networks
+uv run python nn_torch.py
 ```
 
 Or activate the environment:
 
 ```bash
 source .venv/bin/activate
-python LLMs/05-neural-networks/nn_torch.py
+cd LLMs/05-neural-networks
+python nn_torch.py
 ```
 
 ## License
