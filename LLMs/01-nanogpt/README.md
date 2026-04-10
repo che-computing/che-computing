@@ -195,7 +195,7 @@ Every 250th iteration, the training script does a validation step. If the valida
 
 ```
 step 250: train loss 2.4293, val loss 2.4447
-saving checkpoint to out-shakespeare-char-cpu
+saving checkpoint to out-shakespeare-char
 ...
 ```
 
@@ -205,7 +205,7 @@ When we train nanoGPT, it starts with randomly assigned weights and biases. This
 
 > **Exercise 3:** As the model trains, it reports the training and validation losses. In a Jupyter notebook, plot these values with the number of iterations. *Hint:* To capture the output when you perform a training run, you could run the process in the background while redirecting its output to a file: `python train.py config/train_shakespeare_char.py [options] > output.txt &`. (Remember, the ampersand at the end runs the process in the background.) You can still monitor the run by typing `tail -f output.txt`. This command will "follow" the end of the file as it is written.
 
-After the training finishes, we should have the model in `/out-shakespeare-char-cpu`:
+After the training finishes, we should have the model in `/out-shakespeare-char`:
 
 ```
 $ ls -l
@@ -221,7 +221,7 @@ In this case, the model is about 9.3 MB. That's not great! Our *training* text w
 The script `sample.py` runs inference on the model we just trained. We're using the CPU here, too.
 
 ```bash
-python sample.py --out_dir=out-shakespeare-char-cpu --device=cpu
+python sample.py --out_dir=out-shakespeare-char --device=cpu
 ```
 
 After a short time, the model will begin generating text.

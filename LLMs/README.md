@@ -37,7 +37,7 @@ These sections require libraries beyond the base course environment. From the to
 **Section 01 (nanoGPT) and 05 (neural networks):**
 
 ```bash
-uv add torch numpy matplotlib
+uv add torch tiktoken numpy matplotlib
 ```
 
 **Sections 03–04 (RAG and semantic search):**
