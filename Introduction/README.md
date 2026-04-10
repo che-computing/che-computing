@@ -1,25 +1,28 @@
 # Introduction
 
-Course introduction materials for CHEG 667-013.
+**CHEG 667-013 -- Chemical Engineering with Computers**  
+Department of Chemical and Biomolecular Engineering, University of Delaware
 
-## Contents
+---
 
-### lecture_1/
-- **Module 1 - Python_Jupyter_Numpy.ipynb** - Introduction to Python, Jupyter notebooks, and NumPy
-- **hartt CompChE intro materials 2026.pdf** - Introductory lecture slides (PDF)
-- **hartt CompChE intro materials 2026.pptx** - Introductory lecture slides (PowerPoint)
+## Key idea
 
-### lecture_2/
-- **lecture 2.ipynb** - Lecture 2 notebook
-- **lecture 2 class version.ipynb** - Class version of lecture 2
-- **Lorenz.ipynb** - Lorenz system example
-- **che_with_comp S26 lecture 2.pdf** - Lecture 2 slides (PDF)
-- **che_with_comp S26 lecture 2.pptx** - Lecture 2 slides (PowerPoint)
+Get set up with the tools and environment for the course: Python, Jupyter, and your computer.
 
-### lecture_3/
-- **Lecture 3a1 - plotting.ipynb** - Plotting fundamentals
-- **Lecture 3a1 - plotting-class.ipynb** - Class version of plotting fundamentals
-- **Lecture 3a2.ipynb** - Additional plotting exercises
-- **Lecture 3b.ipynb** - Pandas introduction
-- **Lecture 3b-Class.ipynb** - Class version of pandas introduction
-- **hooper 2K.pdf** - Hooper 2K reference material
+## Key goals
+
+- Run Python code in Jupyter notebooks
+- Work with NumPy arrays and basic plotting with Matplotlib
+- Explore a dynamical system (Lorenz) and work with data using pandas
+- Understand the hardware and software on your own machine
+
+---
+
+## Sections
+
+| # | Topic | Description |
+|---|-------|-------------|
+| [lecture_1](lecture_1/) | **Python, Jupyter, NumPy** | First steps with Python, Jupyter notebooks, and NumPy arrays. |
+| [lecture_2](lecture_2/) | **Lorenz system** | Continued Python practice. Simulating and visualizing a chaotic dynamical system. |
+| [lecture_3](lecture_3/) | **Plotting and pandas** | Plotting fundamentals with Matplotlib. Introduction to pandas for data analysis. |
+| [know_your_machine](know_your_machine/) | **Know your machine** | Identify your OS, CPU, RAM, storage, and GPU. Commands for macOS, Linux, Windows, and WSL. |
