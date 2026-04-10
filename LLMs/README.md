@@ -40,7 +40,7 @@ These sections require libraries beyond the base course environment. From the to
 uv add torch tiktoken numpy matplotlib
 ```
 
-**Note:** On Apple Silicon Macs, PyTorch GPU acceleration (MPS) works out of the box. On NVIDIA GPU machines, the default install is CPU-only and you need to reinstall with CUDA support. See [PYTORCH.md](PYTORCH.md) for troubleshooting and device-specific instructions.
+**Note:** On Apple Silicon Macs, PyTorch GPU acceleration (MPS) works out of the box. On NVIDIA GPU machines, the default install is CPU-only and you need to reinstall with CUDA support. See [PYTORCH.md](01-nanogpt/PYTORCH.md) for troubleshooting and device-specific instructions.
 
 **Sections 03–04 (RAG and semantic search):**
 
