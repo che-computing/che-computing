@@ -6,11 +6,13 @@ Course materials for CHEG 667-013: Chemical Engineering Computing.
 
 This repository contains examples and starting points for student work in computational chemical engineering. The course covers:
 
-- **Computational packages**: g-PROMS, ANSYS CFD, M-Star, Aspen Plus, and more
+- **Command line interface**: navigating the file system, file manipulation, pipes and redirects, shell scripting
 - **Python scientific computing stack**: NumPy, SciPy, Matplotlib, PIL
 - **Data management**: pandas and techniques for heterogeneous and large datasets
 - **Numerical methods**: nonlinear algebraic equations, differential equation systems, numerical integration
+- **Large language models**: training a GPT from scratch, running local models, retrieval-augmented generation, neural networks
 - **Interactive computing**: Jupyter notebooks for visualization and exploration
+- **Computational packages**: g-PROMS, ANSYS CFD, M-Star, Aspen Plus, and more
 
 Students will complete a final project creating an interactive visualization of a chemical engineering phenomenon from existing literature.
 
@@ -52,9 +54,10 @@ We encourage the use of LLMs (ChatGPT, Claude, GitHub Copilot, etc.) as coding t
 |--------|----------|
 | `Introduction/` | Python, Jupyter, NumPy, plotting, and pandas intro (lectures 1-3) |
 | `Python_Basics/` | Python fundamentals review |
-| `CLI/` | Command-line interface usage |
+| `CLI/` | Command line interface: navigation, files, pipes, scripting |
 | `Tidy_Data/` | Data organization with pandas |
 | `Visualization/` | Matplotlib and data visualization |
 | `Scientific_Computing_Stack/` | NumPy, SciPy, and numerical methods |
+| `LLMs/` | Large language models: nanoGPT, Ollama, RAG, neural networks |
 | `Projects/` | Project templates and examples |
 | `students/` | Student work directory |
