@@ -13,7 +13,8 @@ A hands-on workshop on Large Language Models and machine learning for engineers.
 | [02](02-ollama/) | **Local models with Ollama** | Run pre-trained LLMs locally. Summarize documents, query arXiv, generate code, build custom models. |
 | [03](03-rag/) | **Retrieval-Augmented Generation** | Build a RAG system: chunk documents, embed them, and query with an LLM grounded in your own data. |
 | [04](04-semantic-search/) | **Advanced retrieval** | Hybrid BM25 + vector search with cross-encoder re-ranking. Compares summarization versus raw retrieval. |
-| [05](05-neural-networks/) | **Building a neural network** | Implement a one-hidden-layer network from scratch in numpy, then in PyTorch. Fits $C_p(T)$ data for N₂. |
+| [05](05-tool-use/) | **Tool use and agentic systems** | Connect an LLM to Python functions via tool calling. Build a thermo assistant. Understand how ChatGPT, Claude, and Copilot actually work. |
+| [06](06-neural-networks/) | **Building a neural network** | Implement a one-hidden-layer network from scratch in numpy, then in PyTorch. Fits $C_p(T)$ data for N₂. |
 
 
 
@@ -34,7 +35,7 @@ Each section has its own `README.md` with a full walkthrough, exercises, and any
 
 These sections require libraries beyond the base course environment. From the top-level project directory, add them with `uv`:
 
-**Section 01 (nanoGPT) and 05 (neural networks):**
+**Section 01 (nanoGPT) and 06 (neural networks):**
 
 ```bash
 uv add torch tiktoken numpy matplotlib
@@ -51,7 +52,7 @@ uv add llama-index-core llama-index-readers-file llama-index-llms-ollama llama-i
 Then `cd` into the section directory before running scripts or notebooks, since they reference local data files:
 
 ```bash
-cd LLMs/05-neural-networks
+cd LLMs/06-neural-networks
 uv run python nn_torch.py
 ```
 
@@ -59,7 +60,7 @@ Or activate the environment:
 
 ```bash
 source .venv/bin/activate
-cd LLMs/05-neural-networks
+cd LLMs/06-neural-networks
 python nn_torch.py
 ```
 

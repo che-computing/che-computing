@@ -1,4 +1,4 @@
-# Large Language Models Part V: Building a Neural Network
+# Large Language Models Part VI: Building a Neural Network
 
 **CHEG 667-013 — Chemical Engineering with Computers**  
 Department of Chemical and Biomolecular Engineering, University of Delaware
