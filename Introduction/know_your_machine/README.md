@@ -264,6 +264,24 @@ echo "$(uname -o) $(uname -r), $(lscpu | grep 'Model name' | sed 's/.*: *//' ), 
 > **Exercise 6:** Fill in the table above. Compare with a classmate. How are your machines different? How might those differences affect your experience in this course?
 
 
+## 7. Keeping a machine log
+
+Engineers keep logs for lab equipment, process equipment, and instruments. Your computer deserves the same treatment. Create a document called `machine_log` in your personal files (not necessarily in the course repo) and start it with the spec table from section 6. It should be a simple format -- a text, rich text, or markdown file.
+
+While you are at it, *give your machine a name* if you have not already. (On macOS: System Settings > General > About > Name. On Linux: `hostnamectl set-hostname yourname`. On Windows: Settings > System > About > Rename this PC.) A named machine is easier to reference in logs, SSH configs, and conversation, especially once you have more than one. Put the name at the top of your log.
+
+After that, add a dated entry whenever you:
+
+- **Install or upgrade the OS** or major software
+- **Change system configuration** (environment variables, shell settings, drivers, WSL setup)
+- **Encounter a problem and solve it** (the error, what you tried, what worked)
+- **Upgrade hardware** (new RAM, new drive, etc.)
+
+Keep entries short. Date, what changed, and the outcome. When something breaks months later, you will be glad you wrote down what you changed and when. This is especially valuable when troubleshooting: knowing what was different before the problem started is often the fastest path to a fix.
+
+> **Exercise 7:** Start your machine log. Put the spec table at the top and add an entry for today.
+
+
 ## Additional resources
 
 - [How computers work (Khan Academy)](https://www.khanacademy.org/computing/code-org/computers-and-the-internet) -- accessible overview of hardware fundamentals
