@@ -29,7 +29,7 @@ A hands-on workshop on Large Language Models and machine learning for engineers.
 
 
 
-Each section has its own `README.md` with a full walkthrough, exercises, and any code or data needed.
+Each section has its own `README.md` with a full walkthrough, exercises, and any code or data needed. See [vocab.md](vocab.md) for a glossary of key terms organized by section.
 
 ### Additional dependencies
 

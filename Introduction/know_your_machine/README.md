@@ -284,5 +284,6 @@ Keep entries short. Date, what changed, and the outcome. When something breaks m
 
 ## Additional resources
 
-- [How computers work (Khan Academy)](https://www.khanacademy.org/computing/code-org/computers-and-the-internet) -- accessible overview of hardware fundamentals
+- [Crash Course Computer Science](https://www.youtube.com/playlist?list=PL8dPuuaLjXtNlUrzyH5r6jN9ulIgZBpdo) -- episodes 1-10 cover hardware fundamentals (transistors, ALU, registers, RAM, CPU, instructions) at a reasonable pace
+- J. Clark Scott, *But How Do It Know?* -- a short, readable book that builds a computer from logic gates up. Good for understanding what is actually happening inside the machine.
 - `htop` -- an interactive process viewer for the terminal that shows CPU, memory, and process usage in real time. Install with `brew install htop` (macOS) or `sudo apt install htop` (Linux/WSL). Try running it!
