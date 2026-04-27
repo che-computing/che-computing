@@ -100,7 +100,7 @@ Save this as `cache_model.py` and run it:
 ```bash
 python cache_model.py
 ```
-
+(This is also saved in the Github.) Each script that uses the model will set environmental variables to prevent checking for updates. You can manually update either by running `cache_model.py` or editing the scripts themselves.
 
 ## 2. The documents
 
