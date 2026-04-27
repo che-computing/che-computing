@@ -6,6 +6,14 @@
 # August 2025
 # E. M. Furst
 
+# Environment vars must be set before importing huggingface/transformers
+# libraries, because huggingface_hub.constants evaluates HF_HUB_OFFLINE
+# at import time.
+import os
+os.environ["TOKENIZERS_PARALLELISM"] = "false"
+os.environ["SENTENCE_TRANSFORMERS_HOME"] = "./models"
+os.environ["HF_HUB_OFFLINE"] = "1"
+
 from llama_index.core import (
     SimpleDirectoryReader,
     VectorStoreIndex,
