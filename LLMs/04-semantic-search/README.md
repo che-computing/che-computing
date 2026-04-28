@@ -121,6 +121,27 @@ These come *before* any LlamaIndex or Hugging Face imports because the libraries
 
 ## 3. Building the vector store
 
+### A larger corpus
+
+The hybrid retrieval and re-ranking pipeline only earns its keep on a corpus large enough that retrieval is genuinely selective. The 10 emails from Part III are too few -- vector and BM25 will return almost the same chunks every time. For this section, we recommend a 100-abstract arXiv corpus.
+
+If you did Exercise 8 in Part III, you already have one. Otherwise, run:
+
+```bash
+python ../03-rag/fetch_arxiv.py --category cs.LG --max 100 --output data
+```
+
+This populates `./data` with 100 recent papers from `cs.LG` (machine learning). Other relevant categories:
+
+- `physics.chem-ph` -- chemical physics
+- `cond-mat.soft` -- soft matter
+- `physics.flu-dyn` -- fluid dynamics
+- `cs.AI` -- artificial intelligence
+
+You can also drop in your own collection: NIST data sheets, CCPS process safety case studies (https://www.aiche.org/ccps/resources), US Chemical Safety Board incident reports (https://www.csb.gov/investigations/), or any other text-format documents. PDFs work too -- `SimpleDirectoryReader` reads them automatically when `llama-index-readers-file` is installed.
+
+### Building the index
+
 The `build_store.py` script works like the one in Part III, with a few differences:
 
 - **Smaller chunks**: 256 tokens (vs. 500 in Part III) with 25 tokens of overlap
@@ -263,6 +284,8 @@ This is a fallback when you know exactly what you're looking for and don't need 
 > **Exercise 7:** Modify the prompt in `query_hybrid.py`. Try asking the model to respond as a specific persona, or to format the output differently (e.g., as a timeline, or as bullet points).
 
 > **Exercise 8:** Build this system over your own document collection — class notes, research papers, or a downloaded text corpus. Which retrieval mode works best for your documents?
+
+> **Exercise 9:** The cross-encoder we use (`cross-encoder/ms-marco-MiniLM-L-12-v2`) and the embedding model (`BAAI/bge-large-en-v1.5`) date from 2022-2024. Newer models are likely available. Browse the [MTEB leaderboard](https://huggingface.co/spaces/mteb/leaderboard) for current top embedding models and re-rankers. Swap one in (you will need a full rebuild if you change the embedding model). Does retrieval quality improve? At what cost in model size and speed? This is a recurring task in production systems — models age, and the right answer in 2024 is not the right answer today.
 
 
 ## Additional resources and references
