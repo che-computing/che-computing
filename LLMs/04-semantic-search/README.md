@@ -83,19 +83,39 @@ We use `cross-encoder/ms-marco-MiniLM-L-12-v2` to re-rank the merged candidates 
 
 ### Prerequisites
 
-Everything from Part III, plus a few additional packages:
+Everything from Part III, plus a few additional packages. Section-specific libraries are listed in the local `requirements.txt`, not in the course's top-level `pyproject.toml`.
+
+**If you are using the course's `che-computing` venv with `uv`** (recommended):
 
 ```bash
-pip install llama-index-retrievers-bm25 nltk
+cd ~/che-computing
+uv add $(cat LLMs/04-semantic-search/requirements.txt)
 ```
 
-A `requirements.txt` is provided with the full set of dependencies:
+**With a plain venv:**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-The cross-encoder model (`cross-encoder/ms-marco-MiniLM-L-12-v2`) will download automatically on first use via `sentence-transformers`. It is small (~130 MB).
+The new packages over Part III are `llama-index-retrievers-bm25` (BM25 keyword retrieval) and `nltk` (used by `search_keywords.py` for part-of-speech tagging).
+
+### Cache the models
+
+**Required.** This section uses *two* models: the embedding model from Part III (cached if you ran `cache_model.py` already) and a cross-encoder for re-ranking. Both must be cached before `build_store.py` and `query_hybrid.py` will run, since the scripts run in offline mode.
+
+If you have already cached the embedding model in Part III, point this section at it:
+
+```bash
+cd LLMs/04-semantic-search
+ln -s ../03-rag/models models
+```
+
+Then pre-cache the cross-encoder (`cross-encoder/ms-marco-MiniLM-L-12-v2`, ~130 MB) by running a similar one-shot script (or temporarily set `HF_HUB_OFFLINE=0` in your shell for the first run of `build_store.py`).
+
+If you have not cached the embedding model yet, run `python ../03-rag/cache_model.py` first.
+
+### Pull the LLM
 
 Make sure `ollama` is running and `command-r7b` is available:
 

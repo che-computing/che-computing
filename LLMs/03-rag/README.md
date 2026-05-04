@@ -59,19 +59,34 @@ source .venv/bin/activate
 
 ### Install the required packages
 
+The course's top-level `pyproject.toml` does not include the section-specific libraries — only the base scientific computing stack. Each LLM section has a `requirements.txt` listing what it needs. Install them on top of your existing environment.
+
+**If you are using the course's `che-computing` venv with `uv`** (recommended):
+
 ```bash
-pip install llama-index-core llama-index-readers-file \
-    llama-index-llms-ollama llama-index-embeddings-huggingface \
-    python-dateutil
+cd ~/che-computing
+uv add $(cat LLMs/03-rag/requirements.txt)
 ```
 
-The `llama-index-*` packages are components of the [LlamaIndex](https://docs.llamaindex.ai/en/stable/) framework, which provides the plumbing for building RAG systems. `python-dateutil` is used by `clean_eml.py` for parsing email dates.
+`uv add` adds the packages to `pyproject.toml`, updates `uv.lock`, and installs them into `.venv/`.
 
-A `requirements.txt` is provided:
+**If you have a plain venv activated:**
 
 ```bash
 pip install -r requirements.txt
 ```
+
+Either way, the relevant packages are:
+
+```
+llama-index-core
+llama-index-readers-file
+llama-index-llms-ollama
+llama-index-embeddings-huggingface
+python-dateutil
+```
+
+The `llama-index-*` packages are components of the [LlamaIndex](https://docs.llamaindex.ai/en/stable/) framework, which provides the plumbing for building RAG systems. `python-dateutil` is used by `clean_eml.py` for parsing email dates.
 
 ### Pull the LLM
 
@@ -85,22 +100,18 @@ Other models work too — `llama3.1:8B`, `deepseek-r1:8B`, `gemma3:1b` — but `
 
 ### Cache the embedding model
 
-The embedding model converts text into vectors. We use `BAAI/bge-large-en-v1.5`, a sentence transformer hosted on Huggingface. It will download automatically on first use (~1.3 GB), but you can pre-cache it with a short Python script:
+**This step is required, not optional.** The embedding model `BAAI/bge-large-en-v1.5` (~1.3 GB) is downloaded from Hugging Face on first use. The `build.py` and `query.py` scripts run in *offline mode* (`HF_HUB_OFFLINE=1`) so that subsequent runs are fast and deterministic — but that means they cannot download the model on demand. If you skip this step, the scripts will fail with a `LocalEntryNotFoundError`.
 
-```python
-from llama_index.embeddings.huggingface import HuggingFaceEmbedding
-embed_model = HuggingFaceEmbedding(
-    cache_folder="./models",
-    model_name="BAAI/bge-large-en-v1.5"
-)
-```
-
-Save this as `cache_model.py` and run it:
+Run the included `cache_model.py` script first:
 
 ```bash
+cd LLMs/03-rag
 python cache_model.py
 ```
-(This is also saved in the Github.) Each script that uses the model will set environmental variables to prevent checking for updates. You can manually update either by running `cache_model.py` or editing the scripts themselves.
+
+This populates `./models/` with the embedding model. After it succeeds, `build.py` and `query.py` will run.
+
+If you ever need to refresh the model or switch to a different one, edit `cache_model.py` (or temporarily set `HF_HUB_OFFLINE=0` in your shell) and re-run.
 
 ## 2. The libraries we use
 
