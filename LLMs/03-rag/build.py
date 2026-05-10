@@ -37,7 +37,7 @@ def main():
     # Create the custom textsplitter
     # Set chunk size and overlap (e.g., 256 tokens, 25 tokens overlap)
     text_splitter = SentenceSplitter(
-        chunk_size=500,
+        chunk_size=250,
         chunk_overlap=50,
     )
     Settings.text_splitter = text_splitter
