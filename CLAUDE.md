@@ -23,7 +23,7 @@ Course materials repository for CHEG 667-013 (chemical engineering computing). C
 
 ## Git Workflow
 
-- **Main branch**: `main` (stable, for student access)
-- **Development branch**: `initial-build-out` (instructor changes)
+- **Main branch**: `main` — active development and student access. Instructors commit here directly or via short-lived feature branches.
+- **Archived**: `initial-build-out` — early scaffolding branch, frozen ~4 months ago. All useful content was migrated to `main`; do not commit to it.
 - **Remote**: https://github.com/che-computing/che-computing.git
-- Students use a pull-only workflow (see `git_instructions.md`)
+- Students use a pull-only workflow (see `git_instructions.md`).
