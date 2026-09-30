@@ -15,7 +15,7 @@ Install git, configure your identity, and use it to download and stay current wi
 
 This module is **pull-focused**. Authentication, pushing your own commits, branching, and merging belong in a later module on git collaboration. For now, the goal is to *receive* updates reliably.
 
-> **Windows users:** install WSL before starting this module. See [../WSL.md](../WSL.md). All commands below assume a Unix-style terminal (macOS, Linux, or WSL).
+> **Windows users:** install WSL before starting this module. See [../wsl.md](../wsl.md). All commands below assume a Unix-style terminal (macOS, Linux, or WSL).
 
 ---
 

@@ -1,4 +1,4 @@
-Tidy_Data/data_lecture_2/DomesticNames_National.txt filter=lfs diff=lfs merge=lfs -text
+tidy-data/data-lecture-2/DomesticNames_National.txt filter=lfs diff=lfs merge=lfs -text
 
 *.ipynb	diff=jupyternotebook
 

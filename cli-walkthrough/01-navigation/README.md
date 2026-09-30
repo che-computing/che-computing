@@ -29,7 +29,7 @@ Our focus will be on Unix commands. This is the native environment for Linux and
 
 Windows 10 and 11 users need to install the *Windows Subsystem for Linux* (WSL). In short: open PowerShell **as Administrator**, run `wsl --install`, restart your computer, then launch Ubuntu from the Start menu to create a username and password.
 
-See [**WSL.md**](WSL.md) for detailed step-by-step instructions and troubleshooting.
+See [**wsl.md**](wsl.md) for detailed step-by-step instructions and troubleshooting.
 
 - [How to install Linux on Windows with WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
 - [Set up a WSL development environment](https://learn.microsoft.com/en-us/windows/wsl/setup/environment)

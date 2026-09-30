@@ -17,7 +17,7 @@ This guide is designed for students starting a computing course, but should be u
 - A terminal: Terminal or iTerm on macOS, any terminal emulator on Linux, or PowerShell on Windows
 - No prior command line or git experience required
 
-**Windows users: no extra setup to start.** You can work through most of module 01 using PowerShell alone. You will want the Windows Subsystem for Linux (WSL) before tackling module 02 (git) and the optional WSL section at the end of module 01. See [WSL.md](WSL.md) when you get there.
+**Windows users: no extra setup to start.** You can work through most of module 01 using PowerShell alone. You will want the Windows Subsystem for Linux (WSL) before tackling module 02 (git) and the optional WSL section at the end of module 01. See [wsl.md](wsl.md) when you get there.
 
 ## Getting started
 

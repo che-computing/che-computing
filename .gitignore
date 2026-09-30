@@ -210,8 +210,8 @@ marimo/_lsp/
 __marimo__/
 
 # Generated arXiv data (fetched by students during LLM exercises)
-LLMs/02-ollama/arxiv_cl.xml
-LLMs/03-rag/data_arxiv/
+llms/02-ollama/arxiv_cl.xml
+llms/03-rag/data_arxiv/
 
-# Webcam captures saved by Computer_Vision notebooks
-Computer_Vision/class for eric.png
+# Webcam captures saved by computer-vision notebooks
+computer-vision/class for eric.png

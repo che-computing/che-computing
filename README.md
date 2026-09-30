@@ -42,25 +42,25 @@ Familiarity with Python basics: variable types, loops, and functions. Some Pytho
    git commit -m "description of work"
    ```
 
-This is a pull-only workflow. See [git_instructions.md](git_instructions.md) for detailed guidance.
+This is a pull-only workflow. See [git-instructions.md](git-instructions.md) for detailed guidance.
 
 ## AI Policy
 
-We encourage the use of LLMs (ChatGPT, Claude, GitHub Copilot, etc.) as coding tools in this course. See [ai_policy.md](ai_policy.md) for guidelines and resources.
+We encourage the use of LLMs (ChatGPT, Claude, GitHub Copilot, etc.) as coding tools in this course. See [ai-policy.md](ai-policy.md) for guidelines and resources.
 
 ## Repository Structure
 
 | Folder | Contents |
 |--------|----------|
 | `computing-setup/` | Getting your machine ready: know your hardware, git basics, editors |
-| `Introduction/` | Python, Jupyter, NumPy, plotting, and pandas intro (lectures 1-3) |
-| `Python_Basics/` | Python fundamentals review |
+| `introduction/` | Python, Jupyter, NumPy, plotting, and pandas intro (lectures 1-3) |
+| `python-basics/` | Python fundamentals review |
 | `cli-walkthrough/` | Hands-on command line walkthrough: navigation, files, pipes, processes, scripting |
-| `Tidy_Data/` | Data organization with pandas |
-| `Visualization/` | Matplotlib and data visualization |
-| `Scientific_Computing_Stack/` | NumPy, SciPy, and numerical methods |
-| `Computer_Vision/` | Image capture and processing with OpenCV |
-| `LLMs/` | Large language models: nanoGPT, Ollama, RAG, neural networks |
+| `tidy-data/` | Data organization with pandas |
+| `visualization/` | Matplotlib and data visualization |
+| `scientific-computing-stack/` | NumPy, SciPy, and numerical methods |
+| `computer-vision/` | Image capture and processing with OpenCV |
+| `llms/` | Large language models: nanoGPT, Ollama, RAG, neural networks |
 | `coding-with-ai/` | Working effectively with AI coding assistants |
-| `Projects/` | Project templates and examples |
+| `projects/` | Project templates and examples |
 | `students/` | Student work directory |

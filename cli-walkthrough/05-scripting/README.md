@@ -51,7 +51,7 @@ Clear out a directory structure for deletion using the command:
 $ rm -r *
 ```
 
-***Be careful! Remember, there is no undo!*** For a cautionary tale about what can go wrong, see [The Toy Story 2 Disaster](rm_story.md).
+***Be careful! Remember, there is no undo!*** For a cautionary tale about what can go wrong, see [The Toy Story 2 Disaster](rm-story.md).
 
 
 
