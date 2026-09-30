@@ -24,7 +24,7 @@ Students and practicing engineers who are already using AI assistants but want t
 
 ## Prerequisites
 
-- A working development setup (editor, terminal, version control). See [computing-setup](https://lem.che.udel.edu/git/furst/computing-setup) and [cli-walkthrough](https://lem.che.udel.edu/git/furst/cli-walkthrough) for the underlying skills.
+- A working development setup (editor, terminal, version control). See [computing-setup](../Computing_Setup/) and [cli-walkthrough](../CLI_Walkthrough/) for the underlying skills.
 - Access to at least one AI tool. The examples use Claude and ChatGPT in web chat form, Claude Code or Cursor as in-project chat / agentic tools, and GitHub Copilot / Codeium / Microsoft Copilot interchangeably for autocomplete. University-provided access (e.g., Microsoft Copilot or Gemini through institutional agreements) works equally well for nearly everything covered here.
 
 ## A note on tools and dates

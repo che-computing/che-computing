@@ -4,7 +4,7 @@
 
 You do not have to use a frontier cloud model to use AI in your work. A "local" model runs entirely on your own hardware with no API, no per-token cost, and no data leaving the machine. Local models cut across every workflow we've covered (web chat, autocomplete, in-project chat, and agentic) rather than being a separate mode. The same workflow patterns we've reviewed in this tutorial apply to local models. What changes is the tool that hosts the model and what you give up (and gain) by running it yourself.
 
-This section is about local models as a *user* of AI coding tools. If you want to understand how local models work under the hood, train your own, or build the infrastructure around them, see  [llm-workshop](https://lem.che.udel.edu/git/furst/llm-workshop).
+This section is about local models as a *user* of AI coding tools. If you want to understand how local models work under the hood, train your own, or build the infrastructure around them, see  [llm-workshop](../../LLMs/).
 
 ## Key goals
 
@@ -54,7 +54,7 @@ A note on **licenses**, since "open weights" is not the same as "open source." M
 
 **Quantization** (compressing model weights from 16-bit floats down to 4-bit or 5-bit integers) is what makes large models fit on consumer hardware. We trade a small amount of quality for a large amount of memory savings. Most local-model tools default to a sensible quantization.
 
-If you took the time to fill out the spec table in [computing-setup section 01](https://lem.che.udel.edu/git/furst/computing-setup/src/branch/main/01-know-your-machine/), you already know what tier you're in.
+If you took the time to fill out the spec table in [computing-setup section 01](../../Computing_Setup/01-know-your-machine/), you already know what tier you're in.
 
 
 ## Local models across the workflow
@@ -144,7 +144,7 @@ If you want to try local models, the lowest-friction path is:
 4. Try it in your editor: install **Continue.dev**, configure it to use Ollama as the provider, point it at your model.
 5. Try it agentic: install **Aider** (`pip install aider-chat`), run `aider --model ollama/<model-name>` in a project directory.
 
-For deeper setup — choosing models, understanding quantization, building applications around local models — go to the [llm-workshop](https://lem.che.udel.edu/git/furst/llm-workshop). That repo covers how local models work and how to build with them, including RAG, semantic search, and tool use.
+For deeper setup — choosing models, understanding quantization, building applications around local models — go to the [llm-workshop](../../LLMs/). That repo covers how local models work and how to build with them, including RAG, semantic search, and tool use.
 
 
 ## Exercises

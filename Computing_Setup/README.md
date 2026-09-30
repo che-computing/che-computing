@@ -34,8 +34,8 @@ Each section has its own `README.md` with a walkthrough and exercises.
 
 Once you are comfortable with your machine, can pull updates with git, and have a working editor, two companion guides build on this one:
 
-- [**cli-walkthrough**](https://lem.che.udel.edu/git/furst/cli-walkthrough). A hands-on tour of the Unix command line, covering navigation, file manipulation, searching, processes, scripting, and remote access.
-- [**coding-with-ai**](https://lem.che.udel.edu/git/furst/coding-with-ai). Working effectively with AI coding assistants. The *practice* counterpart to module 03's *setup*: when to copy-paste, when to use the editor, when to use an agent, and how to verify and cite what comes out.
+- [**cli-walkthrough**](../CLI_Walkthrough/). A hands-on tour of the Unix command line, covering navigation, file manipulation, searching, processes, scripting, and remote access.
+- [**coding-with-ai**](../Coding_with_AI/). Working effectively with AI coding assistants. The *practice* counterpart to module 03's *setup*: when to copy-paste, when to use the editor, when to use an agent, and how to verify and cite what comes out.
 
 Either order works. Many readers will benefit from doing the cli-walkthrough first, since the command line shows up everywhere afterward.
 

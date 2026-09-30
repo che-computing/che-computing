@@ -166,7 +166,7 @@ Then create a small Python file, start typing a function signature, and see whet
 
 This module covered *setup*. Knowing **when** to copy-paste, **when** to use the editor, and **when** to use agents (and how to use each well) is the subject of a companion guide:
 
-- [**coding-with-ai**](https://lem.che.udel.edu/git/furst/coding-with-ai). Working effectively with AI coding assistants. The natural next step once your editor is configured.
+- [**coding-with-ai**](../../Coding_with_AI/). Working effectively with AI coding assistants. The natural next step once your editor is configured.
 
 
 ## Exercises
