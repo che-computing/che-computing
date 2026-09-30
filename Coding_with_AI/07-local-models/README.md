@@ -144,7 +144,7 @@ If you want to try local models, the lowest-friction path is:
 4. Try it in your editor: install **Continue.dev**, configure it to use Ollama as the provider, point it at your model.
 5. Try it agentic: install **Aider** (`pip install aider-chat`), run `aider --model ollama/<model-name>` in a project directory.
 
-For deeper setup — choosing models, understanding quantization, building applications around local models — go to the [llm-workshop](../../LLMs/). That repo covers how local models work and how to build with them, including RAG, semantic search, and tool use.
+For deeper setup — choosing models, understanding quantization, building applications around local models — go to the [LLMs](../../LLMs/) section. It covers how local models work and how to build with them, including RAG, semantic search, and tool use.
 
 
 ## Exercises

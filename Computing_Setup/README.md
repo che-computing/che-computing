@@ -21,11 +21,11 @@ This guide is designed for students starting a computing course, but should be u
 
 ## Getting started
 
-You can read each module right here on the web — no setup is needed to begin. Once you have completed module 02 (git), you can optionally clone the repository for offline access:
+You can read each module right here on the web — no setup is needed to begin. Once you have completed module 02 (git), you can optionally clone the course repository for offline access:
 
 ```bash
-git clone https://lem.che.udel.edu/git/furst/computing-setup.git
-cd computing-setup
+git clone https://github.com/che-computing/che-computing.git
+cd che-computing/Computing_Setup
 ```
 
 Each section has its own `README.md` with a walkthrough and exercises.

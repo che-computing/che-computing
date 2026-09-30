@@ -95,13 +95,13 @@ git clone <url>
 For example:
 
 ```bash
-git clone https://lem.che.udel.edu/git/furst/cli-walkthrough.git
+git clone https://github.com/che-computing/che-computing.git
 ```
 
-This creates a folder named `cli-walkthrough` in your current directory. Move into it:
+This creates a folder named `che-computing` in your current directory. Move into it:
 
 ```bash
-cd cli-walkthrough
+cd che-computing
 ```
 
 > **Tip:** Be intentional about *where* you clone. Many people keep all their repos under one directory, e.g., `~/repos` or `~/code`. Avoid cloning into folders synced by Dropbox, iCloud, or OneDrive. Sync conflicts and git history do not mix well.
@@ -219,7 +219,7 @@ Those topics (personal access tokens, SSH keys, branching, merging, pushing) are
 
 > **Exercise 2:** Set your `user.name` and `user.email` with `git config --global`. Verify with `git config --global --list`.
 
-> **Exercise 3:** Clone a public repository of your choosing (the cli-walkthrough URL above works as a default). Where did you clone it to?
+> **Exercise 3:** Clone a public repository of your choosing (the che-computing URL above works as a default). Where did you clone it to?
 
 > **Exercise 4:** Run `git status` inside the cloned repo. What does it report?
 

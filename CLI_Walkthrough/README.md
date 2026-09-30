@@ -23,11 +23,11 @@ A hands-on walkthrough of the Unix command line interface. Learn how to navigate
 
 ## Getting started
 
-Clone this repository and work through each section in order:
+Clone the course repository and work through each section in order:
 
 ```bash
-git clone https://lem.che.udel.edu/git/furst/cli-walkthrough.git
-cd cli-walkthrough
+git clone https://github.com/che-computing/che-computing.git
+cd che-computing/CLI_Walkthrough
 ```
 
 Each section has its own `README.md` with a full walkthrough and exercises.
