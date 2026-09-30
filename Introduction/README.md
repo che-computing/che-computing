@@ -26,3 +26,7 @@ Get set up with the tools and environment for the course: Python, Jupyter, and y
 | [lecture_2](lecture_2/) | **Lorenz system** | Continued Python practice. Simulating and visualizing a chaotic dynamical system. |
 | [lecture_3](lecture_3/) | **Plotting and pandas** | Plotting fundamentals with Matplotlib. Introduction to pandas for data analysis. |
 | [Computing_Setup/01](../Computing_Setup/01-know-your-machine/) | **Know your machine** | Identify your OS, CPU, RAM, storage, and GPU. Now part of the Computing Setup guide. |
+
+## References
+
+- W. B. Hooper, "The two-K method predicts head losses in pipe fittings," *Chem. Eng.* **88**(17), 96–100 (August 24, 1981). Used in lecture 3.
