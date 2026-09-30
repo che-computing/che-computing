@@ -8,21 +8,20 @@ Course materials repository for CHEG 667-013 (chemical engineering computing). C
 
 ## Course Module Structure
 
-- `Computing_Setup/` - Machine setup: know your machine, git basics, editors (imported from gitea computing-setup)
+- `computing-setup/` - Machine setup: know your machine, git basics, editors
 - `Introduction/` - Course introduction materials
   - `lecture_1/` - Python, Jupyter, NumPy intro
   - `lecture_2/` - Lorenz system, continued intro
   - `lecture_3/` - Plotting (matplotlib) and pandas intro
 - `Python_Basics/` - Python fundamentals
-- `CLI/` - Command-line interface lecture slides
-- `CLI_Walkthrough/` - Hands-on CLI walkthrough (imported from gitea cli-walkthrough)
+- `cli-walkthrough/` - Hands-on CLI walkthrough
 - `Tidy_Data/` - Data organization and cleaning (pandas)
   - `data_lecture_1/` - Pokemon dataset, pandas exercises, CSV data
 - `Visualization/` - Data visualization (matplotlib, etc.)
 - `Scientific_Computing_Stack/` - NumPy, SciPy, and numerical methods
 - `Computer_Vision/` - OpenCV tutorials
 - `LLMs/` - Large language models workshop
-- `Coding_with_AI/` - Working with AI coding assistants (imported from gitea coding-with-ai)
+- `coding-with-ai/` - Working with AI coding assistants
 - `Projects/` - Course projects
 - `students/` - Student work directory (not modified by instructors)
 

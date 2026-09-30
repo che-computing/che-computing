@@ -54,7 +54,7 @@ A note on **licenses**, since "open weights" is not the same as "open source." M
 
 **Quantization** (compressing model weights from 16-bit floats down to 4-bit or 5-bit integers) is what makes large models fit on consumer hardware. We trade a small amount of quality for a large amount of memory savings. Most local-model tools default to a sensible quantization.
 
-If you took the time to fill out the spec table in [computing-setup section 01](../../Computing_Setup/01-know-your-machine/), you already know what tier you're in.
+If you took the time to fill out the spec table in [computing-setup section 01](../../computing-setup/01-know-your-machine/), you already know what tier you're in.
 
 
 ## Local models across the workflow

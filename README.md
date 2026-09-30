@@ -52,16 +52,15 @@ We encourage the use of LLMs (ChatGPT, Claude, GitHub Copilot, etc.) as coding t
 
 | Folder | Contents |
 |--------|----------|
-| `Computing_Setup/` | Getting your machine ready: know your hardware, git basics, editors |
+| `computing-setup/` | Getting your machine ready: know your hardware, git basics, editors |
 | `Introduction/` | Python, Jupyter, NumPy, plotting, and pandas intro (lectures 1-3) |
 | `Python_Basics/` | Python fundamentals review |
-| `CLI/` | Command line interface lecture slides |
-| `CLI_Walkthrough/` | Hands-on command line walkthrough: navigation, files, pipes, processes, scripting |
+| `cli-walkthrough/` | Hands-on command line walkthrough: navigation, files, pipes, processes, scripting |
 | `Tidy_Data/` | Data organization with pandas |
 | `Visualization/` | Matplotlib and data visualization |
 | `Scientific_Computing_Stack/` | NumPy, SciPy, and numerical methods |
 | `Computer_Vision/` | Image capture and processing with OpenCV |
 | `LLMs/` | Large language models: nanoGPT, Ollama, RAG, neural networks |
-| `Coding_with_AI/` | Working effectively with AI coding assistants |
+| `coding-with-ai/` | Working effectively with AI coding assistants |
 | `Projects/` | Project templates and examples |
 | `students/` | Student work directory |

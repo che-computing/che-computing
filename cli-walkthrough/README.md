@@ -27,7 +27,7 @@ Clone the course repository and work through each section in order:
 
 ```bash
 git clone https://github.com/che-computing/che-computing.git
-cd che-computing/CLI_Walkthrough
+cd che-computing/cli-walkthrough
 ```
 
 Each section has its own `README.md` with a full walkthrough and exercises.

@@ -31,7 +31,7 @@ $ ssh username@hostname
 For example, to connect to a UD server:
 
 ```
-$ ssh ef1j@mahler.che.udel.edu
+$ ssh username@server.udel.edu
 ```
 
 You'll be prompted for your password on the remote machine. Once connected, you'll see a new prompt — everything you type now runs on the remote machine.
